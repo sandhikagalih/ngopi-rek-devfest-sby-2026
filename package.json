@@ -1,0 +1,19 @@
+{
+  "name": "ngopi-rek",
+  "version": "1.0.0",
+  "description": "Demo WebMCP vs MCP: racik es kopi bareng AI agent (DevFest Surabaya 2026)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "demo": "node server.js",
+    "mcp": "node mcp/server.js",
+    "test": "node tests/mcp-client-test.js"
+  },
+  "author": "Sandhika Galih",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "type": "module"
+}
