@@ -81,6 +81,7 @@ Folder `public/` bisa di-hosting statis, misalnya lewat GitHub Pages (workflow s
 
 ## Belajar lebih lanjut
 
+- [WPU Course (wpucourse.id)](https://wpucourse.id/) — belajar Web Development dan AI Engineering lebih lanjut
 - [WebMCP — Chrome for Developers](https://developer.chrome.com/docs/ai/webmcp)
 - [When to use WebMCP and MCP](https://developer.chrome.com/docs/ai/webmcp/compare-mcp)
 - [webmcp.org](https://webmcp.org/) — panduan komunitas
